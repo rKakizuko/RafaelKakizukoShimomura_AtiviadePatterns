@@ -1,7 +1,8 @@
-public class Main {
+package Builder;
+
+public class MainBuilder {
     public static void main(String[] args) {
         ComputadorBuilder builder = new ComputadorBuilder();
-
         Computador pcBasico = builder
                 .setProcessador("Intel Core i5")
                 .setRam("8GB")
